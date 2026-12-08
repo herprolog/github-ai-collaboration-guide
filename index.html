@@ -11,7 +11,7 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="brand">⌘ GitHub共同開発入門</div><a href="https://github.com/herprolog/github-ai-collaboration-guide">GitHubリポジトリ ↗</a></header>
+<header class="top"><div class="brand">⌘ GitHub共同開発入門</div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">BEGINNER'S FIELD GUIDE</div><h1>AIと一緒に、<br>GitHubで開発しよう。</h1><p>Gitの細かい仕組みを最初から全部覚える必要はありません。まずは「作業を始める」「変更を共有する」「他の人の変更を取り込む」という基本の流れを覚え、難しい操作はAIに手伝ってもらいましょう。</p><div class="actions"><a class="btn" href="#daily">毎日の作業を覚える</a><a class="btn secondary" href="#setup">最初の設定を見る</a></div></div></section>
 <div class="layout">
 <aside class="side"><strong>目次</strong><input id="search" type="search" placeholder="ページ内を検索"><nav>
@@ -47,7 +47,7 @@ git config --global push.autoSetupRemote true</code></pre><div class="callout">p
 <section class="section" id="glossary"><h2>10. 用語集</h2><table><tr><th>用語</th><th>意味</th></tr><tr><td>Repository</td><td>リポジトリ。プロジェクトと変更履歴を管理する場所。</td></tr><tr><td>Local</td><td>自分のPC上にある環境。</td></tr><tr><td>Remote</td><td>GitHubなどネットワーク上にある共有先。</td></tr><tr><td>Clone</td><td>リポジトリをPCに複製すること。</td></tr><tr><td>Commit</td><td>変更を履歴として記録すること。</td></tr><tr><td>Push</td><td>ローカルのcommitをリモートへ送ること。</td></tr><tr><td>Pull</td><td>リモートの変更を取得して現在のブランチへ統合すること。</td></tr><tr><td>Fetch</td><td>リモートの情報・変更を取得すること。通常、作業ブランチへの統合はしない。</td></tr><tr><td>Branch</td><td>変更を分けて作業するための枝。</td></tr><tr><td>Merge</td><td>別々のブランチの変更を統合すること。</td></tr><tr><td>PR</td><td>Pull Request。変更を取り込んでもらうための提案。</td></tr><tr><td>Review</td><td>コードや変更内容を確認すること。</td></tr><tr><td>Conflict</td><td>変更を自動で統合できず、手動の判断が必要な状態。</td></tr><tr><td>HEAD</td><td>現在チェックアウトしているcommitやブランチを指す参照。</td></tr><tr><td>Origin</td><td>clone時に通常設定されるリモートリポジトリの名前。</td></tr><tr><td>SSH</td><td>暗号化された通信・認証方式。GitHubへの接続にも使う。</td></tr><tr><td>Config</td><td>Gitの動作やユーザー情報などを設定する仕組み。</td></tr><tr><td>Diff</td><td>変更前と変更後の差分。</td></tr></table></section>
 <section class="section" id="safety"><h2>11. 共同開発で守ること</h2><ul><li>作業開始前に <code>git status</code> と <code>git pull</code> を確認する。</li><li>mainへ直接pushせず、ブランチとPRを使う。</li><li>commitやPRには、何を変えたか分かる説明を書く。</li><li>他人の変更を確認せずに上書きしない。</li><li>APIキー、パスワード、秘密鍵、.envなどをリポジトリへpushしない。</li><li>AIに秘密情報を貼り付けない。必要なら環境変数やGitHub Secretsを使う。</li><li>AIが実行した操作と差分を最後に自分でも確認する。</li></ul><p>さらに詳しく知りたい場合は、<a href="https://docs.github.com/ja">GitHub公式ドキュメント</a>、<a href="https://git-scm.com/book/ja/v2">Pro Git（日本語）</a>も参考になります。</p></section>
 </main></div>
-<footer>AIと学ぶ GitHub共同開発入門 · GitHub Pagesで公開できます</footer>
+
 <script>
 document.querySelectorAll('pre').forEach(pre=>{const b=document.createElement('button');b.className='copy';b.textContent='コピー';b.onclick=async()=>{const t=pre.querySelector('code')?.innerText||'';try{await navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(()=>b.textContent='コピー',1300)}catch{b.textContent='コピーできません'}};pre.prepend(b)});
 document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('main .section').forEach(s=>s.hidden=q&&!s.innerText.toLowerCase().includes(q))});
